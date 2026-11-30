@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Simio Cheems · Apoya su TikTok</title>
+<meta name="description" content="Sigue a @el.simio.cheems en TikTok y apóyalo con regalos en sus directos.">
+<style>
+  :root{
+    --bg:#0b1511; --bg2:#12261c; --card:#16301f; --line:#2c5a3d;
+    --cream:#f7ecd2; --muted:#b9c9b8; --gold:#ffcb57; --gold2:#ff9f2e; --web:#ffffff;
+  }
+  *{box-sizing:border-box;margin:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Trebuchet MS","Avenir Next",Verdana,sans-serif;
+    color:var(--cream); line-height:1.6;
+    background:
+      radial-gradient(900px 500px at 50% -10%, #1f4a31 0%, transparent 70%),
+      var(--bg);
+    min-height:100vh;
+  }
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+
+  /* Hero */
+  .hero{display:grid;gap:28px;justify-items:center;text-align:center;padding:48px 0 36px}
+  .avatar{width:min(300px,72vw);filter:drop-shadow(0 28px 30px rgba(0,0,0,.55));animation:float 5s ease-in-out infinite}
+  @keyframes float{50%{transform:translateY(-10px) rotate(-1.5deg)}}
+  h1{font-size:clamp(2.2rem,7vw,3.6rem);line-height:1.05;letter-spacing:-.02em}
+  .handle{color:var(--gold);font-weight:700;font-size:1.1rem}
+  .lead{max-width:34rem;color:var(--muted);font-size:1.08rem}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:6px}
+  .btn{
+    display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;
+    transition:transform .15s, box-shadow .15s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn.primary{
+    color:#2b1700;background:linear-gradient(180deg,var(--gold),var(--gold2));
+    box-shadow:0 6px 0 #b86a0c,0 14px 24px rgba(0,0,0,.35);
+  }
+  .btn.primary:active{transform:translateY(3px);box-shadow:0 3px 0 #b86a0c}
+  .btn.ghost{border:2px solid var(--line);background:rgba(255,255,255,.03)}
+  .btn.ghost:hover{border-color:var(--cream)}
+
+  /* Apoyo */
+  section{padding:36px 0}
+  h2{font-size:1.6rem;margin-bottom:6px}
+  .sub{color:var(--muted);margin-bottom:22px}
+  .ways{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .way{
+    background:linear-gradient(160deg,var(--card),var(--bg2));
+    border:1px solid var(--line);border-radius:22px;padding:22px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 12px 22px rgba(0,0,0,.3);
+  }
+  .way h3{font-size:1.1rem;margin-bottom:6px}
+  .way p{color:var(--muted);font-size:.97rem}
+  .ico{width:44px;height:44px;margin-bottom:12px}
+
+  .banner{
+    margin:10px 0 40px;padding:28px;border-radius:26px;text-align:center;
+    background:linear-gradient(135deg,#21532f,#143222);border:1px solid var(--line);
+  }
+  .banner p{max-width:32rem;margin:8px auto 18px;color:var(--muted)}
+  footer{padding:26px 0 40px;text-align:center;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+
+  .chip{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(0,175,240,.12);border:1px solid rgba(0,175,240,.45);font-weight:700}
+  .chip svg{width:38px;height:26px}
+  .legal{font-size:.8rem;color:var(--muted);opacity:.85}
+
+  @media (prefers-reduced-motion:reduce){.avatar{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <mask id="of-hole" maskUnits="userSpaceOnUse" x="100" y="60" width="440" height="300">
+      <rect x="100" y="60" width="440" height="300" fill="#fff"/>
+      <circle cx="256" cy="210" r="40" fill="#000"/>
+    </mask>
+    <symbol id="of-logo" viewBox="110 66 420 286">
+      <g mask="url(#of-hole)">
+        <path fill="#00aff0" d="M335 105 A132 132 0 1 0 255 342 C275 285 305 170 335 105Z"/>
+        <path fill="#008ccf" d="M335 105 C305 170 275 285 255 342 A132 132 0 0 0 375 265 C425 262 462 232 475 182 C450 176 428 178 405 178 C465 168 505 130 517 78 C460 76 385 78 335 105Z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<main class="wrap">
+
+  <header class="hero">
+    <!-- Avatar SVG estilo 3D -->
+    <svg class="avatar" viewBox="0 0 400 400" role="img" aria-label="Cheems, un perro shiba con chaqueta deportiva verde y telaraña, en estilo 3D">
+      <defs>
+        <clipPath id="circ"><circle cx="200" cy="200" r="190"/></clipPath>
+        <radialGradient id="bg3d" cx="35%" cy="25%" r="90%">
+          <stop offset="0" stop-color="#4d7a5d"/><stop offset=".55" stop-color="#25442f"/><stop offset="1" stop-color="#0c1a12"/>
+        </radialGradient>
+        <radialGradient id="fur" cx="35%" cy="28%" r="85%">
+          <stop offset="0" stop-color="#ffd9a3"/><stop offset=".45" stop-color="#e9a463"/><stop offset="1" stop-color="#a95f2a"/>
+        </radialGradient>
+        <radialGradient id="cream" cx="40%" cy="30%" r="80%">
+          <stop offset="0" stop-color="#fffaf0"/><stop offset=".6" stop-color="#f5e3c4"/><stop offset="1" stop-color="#d9bb91"/>
+        </radialGradient>
+        <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#2f7a4f"/><stop offset=".5" stop-color="#1b4f33"/><stop offset="1" stop-color="#0d2819"/>
+        </linearGradient>
+        <linearGradient id="collar" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#3a8d5c"/><stop offset="1" stop-color="#143a24"/>
+        </linearGradient>
+        <radialGradient id="nose" cx="35%" cy="30%" r="80%">
+          <stop offset="0" stop-color="#7b7b86"/><stop offset=".35" stop-color="#25252b"/><stop offset="1" stop-color="#050506"/>
+        </radialGradient>
+        <radialGradient id="eye" cx="35%" cy="30%" r="80%">
+          <stop offset="0" stop-color="#6b4a33"/><stop offset=".5" stop-color="#1e120b"/><stop offset="1" stop-color="#050302"/>
+        </radialGradient>
+        <radialGradient id="ear" cx="50%" cy="60%" r="70%">
+          <stop offset="0" stop-color="#f4b7a2"/><stop offset="1" stop-color="#b8664d"/>
+        </radialGradient>
+        <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+
+      <!-- Aro 3D -->
+      <circle cx="200" cy="200" r="198" fill="#0a120d"/>
+      <circle cx="200" cy="200" r="194" fill="none" stroke="#7fb28f" stroke-opacity=".55" stroke-width="3"/>
+      <circle cx="200" cy="200" r="190" fill="url(#bg3d)"/>
+
+      <g clip-path="url(#circ)">
+        <!-- Cuerpo / chaqueta -->
+        <path d="M70 420 C60 330 85 270 150 250 L250 250 C315 270 340 330 330 420 Z" fill="url(#jacket)"/>
+        <!-- mangas con rayas -->
+        <path d="M70 420 C58 340 78 285 118 262 L142 290 C112 320 106 370 112 420 Z" fill="#1a4a2f"/>
+        <path d="M330 420 C342 340 322 285 282 262 L258 290 C288 320 294 370 288 420 Z" fill="#0f2f1d"/>
+        <g fill="none" stroke="#f4f7f1" stroke-linecap="round" stroke-width="7" opacity=".92">
+          <path d="M122 284 C100 316 96 360 100 410"/>
+          <path d="M136 292 C115 322 111 365 115 415" stroke-width="6"/>
+          <path d="M148 298 C128 326 125 368 129 420" stroke-width="5"/>
+        </g>
+        <!-- brillo del pecho -->
+        <path d="M150 262 C170 300 175 340 170 420 L205 420 L205 262 Z" fill="#fff" opacity=".07"/>
+        <!-- cierre -->
+        <line x1="200" y1="262" x2="200" y2="420" stroke="#08180f" stroke-width="5"/>
+        <line x1="203" y1="262" x2="203" y2="420" stroke="#4c9a6b" stroke-width="1.5" opacity=".7"/>
+        <!-- bolsillo -->
+        <ellipse cx="262" cy="338" rx="26" ry="9" fill="#e9efe6" opacity=".9"/>
+        <!-- cuello -->
+        <path d="M128 255 C150 285 250 285 272 255 L268 232 L132 232 Z" fill="url(#collar)"/>
+        <path d="M132 236 C160 262 240 262 268 236" fill="none" stroke="#7fcf9d" stroke-opacity=".4" stroke-width="3"/>
+
+        <!-- sombra de la cabeza sobre el cuello -->
+        <ellipse cx="200" cy="248" rx="88" ry="18" fill="#000" opacity=".4" filter="url(#soft)"/>
+
+        <!-- Orejas -->
+        <path d="M98 150 C82 98 100 62 135 56 C158 60 172 88 172 112 Z" fill="url(#fur)"/>
+        <path d="M112 136 C102 104 112 84 132 78 C146 84 152 100 150 118 Z" fill="url(#ear)"/>
+        <path d="M302 150 C318 98 300 62 265 56 C242 60 228 88 228 112 Z" fill="url(#fur)"/>
+        <path d="M288 136 C298 104 288 84 268 78 C254 84 248 100 250 118 Z" fill="url(#ear)"/>
+
+        <!-- Cabeza -->
+        <path d="M200 74 C285 74 322 128 316 182 C312 228 262 256 200 256 C138 256 88 228 84 182 C78 128 115 74 200 74 Z" fill="url(#fur)"/>
+        <!-- manchas crema (mejillas y hocico) -->
+        <path d="M200 190 C250 168 312 178 312 206 C306 238 262 256 200 256 C138 256 94 238 88 206 C88 178 150 168 200 190 Z" fill="url(#cream)"/>
+        <ellipse cx="200" cy="198" rx="62" ry="40" fill="url(#cream)"/>
+        <!-- ceja crema -->
+        <ellipse cx="148" cy="130" rx="16" ry="9" fill="#fff0cf" opacity=".85"/>
+        <ellipse cx="252" cy="130" rx="16" ry="9" fill="#fff0cf" opacity=".85"/>
+
+        <!-- Ojos -->
+        <ellipse cx="150" cy="156" rx="17" ry="20" fill="url(#eye)"/>
+        <ellipse cx="250" cy="156" rx="17" ry="20" fill="url(#eye)"/>
+        <circle cx="145" cy="148" r="6" fill="#fff"/><circle cx="245" cy="148" r="6" fill="#fff"/>
+        <circle cx="156" cy="165" r="2.6" fill="#fff" opacity=".7"/><circle cx="256" cy="165" r="2.6" fill="#fff" opacity=".7"/>
+        <!-- párpados semicaídos (look Cheems) -->
+        <path d="M130 146 Q150 134 170 146 L170 140 Q150 126 130 140 Z" fill="#c07a3f"/>
+        <path d="M230 146 Q250 134 270 146 L270 140 Q250 126 230 140 Z" fill="#c07a3f"/>
+
+        <!-- Nariz -->
+        <ellipse cx="200" cy="190" rx="25" ry="17" fill="url(#nose)"/>
+        <ellipse cx="192" cy="183" rx="8" ry="4" fill="#fff" opacity=".55" transform="rotate(-18 192 183)"/>
+        <!-- Boca -->
+        <path d="M200 206 L200 216" stroke="#3b2417" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <path d="M170 218 Q185 232 200 216 Q215 232 230 218" stroke="#3b2417" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        <!-- mofletes sutiles -->
+        <ellipse cx="128" cy="206" rx="18" ry="10" fill="#f09a8a" opacity=".35"/>
+        <ellipse cx="272" cy="206" rx="18" ry="10" fill="#f09a8a" opacity=".35"/>
+        <!-- brillo de cabeza -->
+        <ellipse cx="150" cy="104" rx="46" ry="16" fill="#fff" opacity=".25" transform="rotate(-18 150 104)"/>
+
+        <!-- Telaraña -->
+        <g fill="none" stroke="var(--web)" stroke-linecap="round" filter="url(#glow)" opacity=".92">
+          <g stroke-width="2.6">
+            <path d="M12 130 L250 200"/>
+            <path d="M12 130 L200 12"/>
+            <path d="M12 130 L120 260"/>
+            <path d="M12 130 L12 300"/>
+            <path d="M12 130 L120 12" opacity="0"/>
+            <path d="M12 130 L40 250" opacity="0"/>
+          </g>
+          <g stroke-width="2.2">
+            <path d="M60 114 Q70 150 54 186"/><path d="M60 114 Q96 96 128 112" />
+            <path d="M54 186 Q96 190 122 172"/><path d="M128 112 Q140 148 122 172"/>
+            <path d="M104 98 Q124 156 94 214"/><path d="M104 98 Q150 78 196 96"/>
+            <path d="M94 214 Q140 224 178 196"/><path d="M196 96 Q206 150 178 196"/>
+            <path d="M150 82 Q178 150 140 252" opacity="0"/>
+            <path d="M12 190 Q40 200 54 186"/><path d="M40 70 Q74 100 60 114"/>
+            <path d="M40 70 Q94 52 104 98"/><path d="M80 40 Q130 30 150 60"/>
+            <path d="M150 60 Q172 78 196 96"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Brillo del aro -->
+      <path d="M60 110 A150 150 0 0 1 150 40" stroke="#fff" stroke-opacity=".35" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </svg>
+
+    <div>
+      <h1>El Simio Cheems</h1>
+      <p class="handle">@el.simio.cheems</p>
+    </div>
+    <p class="lead">Memes, risas y mucho Cheems. Si su contenido te saca una sonrisa, ayúdalo a seguir creando: tu apoyo se nota.</p>
+
+    <p class="chip"><svg aria-hidden="true"><use href="#of-logo"/></svg>Disponible también en OnlyFans</p>
+
+    <div class="cta">
+      <a class="btn primary" href="https://www.tiktok.com/@el.simio.cheems?_r=1&amp;_t=ZS-9BpF15htIRe" target="_blank" rel="noopener noreferrer">Ver y apoyar en TikTok</a>
+      <a class="btn ghost" href="#apoyo">Cómo ayudar</a>
+    </div>
+  </header>
+
+  <section id="apoyo">
+    <h2>Formas de apoyar</h2>
+    <p class="sub">Todo ocurre dentro de TikTok, de forma segura y desde tu celular.</p>
+
+    <div class="ways">
+      <article class="way">
+        <svg class="ico" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#ff9f2e"/></linearGradient></defs><rect x="4" y="12" width="36" height="26" rx="6" fill="#b86a0c"/><rect x="4" y="8" width="36" height="26" rx="6" fill="url(#g1)"/><rect x="19" y="8" width="6" height="26" fill="#d9480f" opacity=".85"/><path d="M22 8 C14 -2 8 6 22 8 C36 6 30 -2 22 8Z" fill="#ffd36b"/></svg>
+        <h3>Regala en sus directos</h3>
+        <p>Cuando haga LIVE, envía un regalo desde la propia transmisión. Es la forma más directa de donar.</p>
+      </article>
+      <article class="way">
+        <svg class="ico" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8aa1"/><stop offset="1" stop-color="#d11f4a"/></linearGradient></defs><path d="M22 38 C4 26 6 10 16 10 C20 10 22 14 22 14 C22 14 24 10 28 10 C38 10 40 26 22 38Z" fill="#8a0f2e" transform="translate(0 3)"/><path d="M22 38 C4 26 6 10 16 10 C20 10 22 14 22 14 C22 14 24 10 28 10 C38 10 40 26 22 38Z" fill="url(#g2)"/><ellipse cx="14" cy="16" rx="4" ry="2.5" fill="#fff" opacity=".5" transform="rotate(-30 14 16)"/></svg>
+        <h3>Sigue y da like</h3>
+        <p>Seguir el perfil y dar like ayuda a que más gente descubra sus videos. No cuesta nada.</p>
+      </article>
+      <article class="way">
+        <svg class="ico" viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9be7b0"/><stop offset="1" stop-color="#2f9b5a"/></linearGradient></defs><circle cx="12" cy="25" r="8" fill="#1d6b3c" transform="translate(0 3)"/><circle cx="34" cy="12" r="8" fill="#1d6b3c" transform="translate(0 3)"/><circle cx="34" cy="36" r="8" fill="#1d6b3c" transform="translate(0 3)"/><path d="M12 25 L34 12 M12 25 L34 36" stroke="#9be7b0" stroke-width="3"/><circle cx="12" cy="25" r="8" fill="url(#g3)"/><circle cx="34" cy="12" r="8" fill="url(#g3)"/><circle cx="34" cy="36" r="8" fill="url(#g3)"/></svg>
+        <h3>Comparte con tu gente</h3>
+        <p>Manda un video a quien necesite reírse hoy. Cada compartido le da alcance al creador.</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="banner">
+    <h2>¿Te sacó una risa? Devuélvele el favor.</h2>
+    <p>Entra a su perfil, sigue la cuenta y, si puedes, deja un regalo en su próximo directo.</p>
+    <a class="btn primary" href="https://www.tiktok.com/@el.simio.cheems?_r=1&amp;_t=ZS-9BpF15htIRe" target="_blank" rel="noopener noreferrer">Ir al perfil de @el.simio.cheems</a>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">Página de fans para promocionar @el.simio.cheems. Los regalos y donaciones se realizan dentro de TikTok. OnlyFans es una marca de sus respectivos dueños; no hay afiliación oficial.</div>
+</footer>
+</body>
+</html>
